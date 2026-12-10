@@ -1,0 +1,140 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.75in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \scshape Neeraj Gurunathan} \\ \vspace{1pt}
+    \small +91 7397257555 / +971 581134316 $|$ \href{mailto:neeraj.math06@gmail.com}{neeraj.math06@gmail.com} $|$ Dubai, UAE \\
+    \href{https://github.com/Neeraj-31}{github.com/Neeraj-31} $|$
+    \href{https://www.linkedin.com/in/neeraj-gurunathan-129731218/}{linkedin.com/in/neeraj-gurunathan-129731218}
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {BITS Pilani, Dubai Campus}{Sept. 2024 -- June 2028}
+      {Bachelor of Engineering in Mathematics and Computing}{Dubai, UAE}
+      \resumeItemListStart
+        \resumeItem{CGPA: 8.98/10}
+        \resumeItem{Relevant Coursework: Deep Learning, Numerical Optimization, Numerical Analysis, Data Structures \& Algorithms, Object-Oriented Programming, Probability \& Statistics, Linear Algebra, Mathematical Modeling, Stochastic Calculus \& Applications to Finance}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: Python (PyTorch, scikit-learn, NumPy, SciPy, Pandas, Matplotlib), C++, C, R} \\
+     \textbf{Core Domains}{: Machine Learning, Deep Learning, AI Research, Numerical Methods, Stochastic Processes, Time Series Analysis, Quantitative Finance Research} \\
+     \textbf{Developer Tools}{: Git, GitHub, Jupyter Notebook, VS Code, LaTeX}
+    }}
+ \end{itemize}
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Indian Institute of Technology (IIT) Roorkee}{June 2026 -- July 2026}
+      {Research Intern: ML-Based Cost Overrun Prediction}{Roorkee, India}
+      \resumeItemListStart
+        \resumeItem{Built end-to-end geospatial and climate feature pipelines in Python using GIS, IMD, CHIRPS, and CHIRTS datasets, processing $\sim$10,000 data points.}
+        \resumeItem{Performed feature correlation analysis to identify key environmental and project-level drivers of infrastructure cost overruns.}
+        \resumeItem{Trained, tuned, and benchmarked multiple supervised ML models to predict cost overruns and select the best-performing approach.}
+        \resumeItem{Integrated Monte Carlo simulations with the optimal model to quantify prediction uncertainty and classify project-level financial risk.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {AGCOE}{2026 -- Present}
+      {AI Research Publication Coordinator}{BITS Pilani, Dubai Campus}
+      \resumeItemListStart
+        \resumeItem{Coordinate AI research publications, supporting literature reviews, technical research development, manuscript preparation, and peer-review workflows.}
+        \resumeItem{Collaborate with researchers to evaluate and refine technical work, synthesize emerging AI research, and communicate high-quality research outputs.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Visual-Shift Detection in a JEPA World Model (LeWorldModel)} $|$ \emph{Python, PyTorch, MuJoCo, OGBench}}{2026}
+          \resumeItemListStart
+            \resumeItem{Built a paired visual-shift benchmark on OGBench-Cube (7 shift families, 3 severities) for a SIGReg-regularized JEPA world model; an exact error decomposition showed the encoder causes 99.7\% of prediction error under shift.}
+            \resumeItem{Proposed a normalized transition-residual shift monitor: mean AUROC 0.969 vs.\ 0.922 (predictor ensemble) and 0.899 (latent kNN), and the only score to detect cube-colour shifts (0.90 vs.\ $\leq$0.73).}
+            \resumeItem{Compared four uncertainty baselines (ensemble, kNN, Mahalanobis, prior deviation); closed-loop latent MPC showed background shifts cut planning success from 78\% to $\sim$60\%.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Is Crypto Volatility Rough? Evidence from BTC \& ETH} $|$ \emph{Python, NumPy, SciPy, Binance \& Deribit Data}}{2026}
+          \resumeItemListStart
+            \resumeItem{Estimated the Hurst exponent of BTC/ETH log-volatility from 2,513 days of 1-minute data ($H \approx 0.12$, matching the S\&P 500), robust across 5 realized-variance estimators, 1-second data and measurement-error correction.}
+            \resumeItem{Showed by simulation that the naive estimator cannot separate rough from fast-Markov volatility; indirect inference on the full structure function placed $H$ near 0.015.}
+            \resumeItem{Built rough Bergomi (hybrid-scheme Monte Carlo, 32--40$\times$ variance reduction) and rough Heston (fractional Riccati) pricers from scratch; calibrated 6 models incl.\ SSVI, SABR and Heston to 50 Deribit surfaces.}
+            \resumeItem{Rough Bergomi beat its matched one-factor Bergomi twin on 47 of 50 surfaces by 0.2--0.6 vol pts; showed rough and classical hedge ratios differ by $\leq$0.04 delta, far less than the delta convention (0.09--0.15).}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Professor-Supervised Mathematical Research} $|$ \emph{Stochastic Particle Dynamics}}{Feb. 2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Developing numerical Monte Carlo solvers in Python for coagulation-fragmentation and Becker-D\"oring equations to model steady-state cluster distributions and their applications in financial markets.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\section{Achievements \& Certifications}
+ \begin{itemize}[leftmargin=0.15in]
+    \resumeItem{\textbf{Finalist, IMC Prosperity (2026):} Ranked \#1 Nationally in Manual Trading, applying quantitative and analytical problem-solving under time-sensitive, competitive conditions; placed 3275th of 18803 teams globally.}
+    \resumeItem{\textbf{QRT Asset Allocation Performance Forecasting Challenge (2026):} Achieved a score of 0.5158 against a benchmark of 0.50 (M2PF Data Challenge, Ecole Polytechnique), ranking in the top 10 of the private academic leaderboard.}
+    \resumeItem{\textbf{Certification:} Introduction to Machine Learning for Trading -- QuantInsti (2026)}
+ \end{itemize}
+
+\end{document}
